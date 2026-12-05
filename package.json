@@ -1,0 +1,43 @@
+{
+  "name": "dsh-whale-widget-plus",
+  "version": "1.0.0",
+  "description": "小鲸鱼挂件增强版：多服务商余额、当前运营商模块、每轮消耗字号优化。基于 dsh-whale-widget 0.4.2，独立 bundle，不依赖原插件。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "balance",
+    "widget",
+    "whale"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.png",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "icon.png",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "LICENSE",
+    "PROVENANCE.md",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aploses/dsh-whale-widget-plus.git"
+  },
+  "license": "MIT",
+  "author": "基于 MeteorNOX 的 dsh-whale-widget 修改"
+}

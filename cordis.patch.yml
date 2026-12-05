@@ -1,0 +1,4 @@
+# 独立版小鲸鱼挂件：不与 dsh-whale-widget 共用插件行 id
+- insert:
+    - id: dsh-whale-widget-plus
+      name: dsh-whale-widget-plus
