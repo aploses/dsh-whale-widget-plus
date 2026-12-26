@@ -1,4 +1,4 @@
-# 小鲸鱼挂件·增强版（dsh-whale-widget-plus 1.0.0）
+# 小鲸鱼挂件·增强版（dsh-whale-widget-plus 1.0.1）
 
 一个可独立安装的 DeepSeek Harness（DSH）bundle 插件，基于 `@MeteorNOX/dsh-whale-widget` 0.4.2 增强，**不依赖原插件**。
 
